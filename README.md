@@ -8,7 +8,7 @@ Here Dimension Reversion comes into play (yes I know it's very niche). You press
 <img width="1917" height="1078" alt="Screenshot 2026-12-31 182131" src="https://github.com/user-attachments/assets/846219a2-9f0e-4a7c-9dee-3a6dc2c09510" />
 
 
-Do you see the \_generated:*number* tag? The number is called the ***id*** (the terminology is mine). Once you run the program, you will input the ***id*** for it to find the ***keyword*** you need.
+Do you see the \_generated:*number* tag? The number is called the ***id*** . Once you run the program, you will input the ***id*** for it to find the ***keyword*** (the terminology is mine) you need.
 
 You go back to Minecraft and you type one of the ***keywords*** the program gives you into the book. Sure enough, here is your beautiful dimension with the id you wanted!
 
