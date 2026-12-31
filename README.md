@@ -5,7 +5,7 @@ If yes, then you have definitely found a great dimension. But what if you don't 
 
 Here Dimension Reversion comes into play (yes I know it's very niche). You press F3 and get the debug menu.
 
-<img width="1917" height="1078" alt="Screenshot 2026-12-31 182131" src="https://github.com/user-attachments/assets/a640adf0-4ddf-4e89-81a8-3ff15e9e26c3" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-31 182131" src="https://github.com/user-attachments/assets/846219a2-9f0e-4a7c-9dee-3a6dc2c09510" />
 
 
 Do you see the \_generated:*number* tag? The number is called the ***id*** (the terminology is mine). Once you run the program, you will input the ***id*** for it to find the ***keyword*** you need.
