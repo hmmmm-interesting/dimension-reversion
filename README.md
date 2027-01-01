@@ -12,13 +12,17 @@ Do you see the \_generated:*number* tag? The number is called the ***id*** . Onc
 
 You go back to Minecraft and you type one of the ***keywords*** the program gives you into the book. Sure enough, here is your beautiful dimension with the id you wanted!
 
+### Boasting about speed
+
+It normally takes ~5 minutes on a Google Colab free T4 GPU runtime, with the first ID showing at around 30 seconds!
+
 ### Requirements
 
 Nvidia GPU with CUDA and at least 3GB VRAM (on some tests with T4 on Google Colab, it used <2 GB VRAM so 3GB for good measure)
 
 Probably any normal amount of RAM is ok, even 4 gigs is probably enough (if you have 8 or more, definitely)
 
-CuPy on Python (3? I don't know if my code is Python 2 friendly, probably not)
+CuPy on Python (requirements for that in https://docs.cupy.dev/en/stable/install.html)
 
 ### Installation
 
